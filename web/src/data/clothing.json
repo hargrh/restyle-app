@@ -1,0 +1,122 @@
+[
+  {
+    "id": "item-1",
+    "title": "Vintage Crewneck",
+    "size": "M",
+    "price": "12.99",
+    "condition": "Good",
+    "image": "crewneck.png",
+    "sellerId": "user-1",
+    "repurposeIdeas": [
+      "Crop the hem for a boxy retro fit",
+      "Add embroidered patches for a varsity look",
+      "Layer over a collared shirt for preppy vibes"
+    ],
+    "contactEmail": "person1@example.com"
+  },
+  {
+    "id": "item-2",
+    "title": "Graphic Tee",
+    "size": "S",
+    "price": "9.99",
+    "condition": "Fair",
+    "image": "crewneck.png",
+    "sellerId": "user-2",
+    "repurposeIdeas": [
+      "Turn into a tote bag panel",
+      "Crop and pair with high-waisted jeans",
+      "Use as patchwork for denim jackets"
+    ],
+    "contactEmail": "person2@example.com"
+  },
+  {
+    "id": "item-3",
+    "title": "Cozy Knit Sweater",
+    "size": "L",
+    "price": "18.00",
+    "condition": "Great",
+    "image": "crewneck.png",
+    "sellerId": "user-3",
+    "repurposeIdeas": [
+      "Transform sleeves into leg warmers",
+      "Felt the knit for a cushion cover",
+      "Shorten into a cropped sweater vest"
+    ],
+    "contactEmail": "person3@example.com"
+  },
+  {
+    "id": "item-4",
+    "title": "Classic Denim Jacket",
+    "size": "M",
+    "price": "25.00",
+    "condition": "Good",
+    "image": "crewneck.png",
+    "sellerId": "user-1",
+    "repurposeIdeas": [
+      "Add studs and pins for punk flair",
+      "Remove sleeves to make a vest",
+      "Use panels in a patchwork skirt"
+    ],
+    "contactEmail": "person4@example.com"
+  },
+  {
+    "id": "item-5",
+    "title": "St. Louis Blues V-Neck",
+    "size": "M",
+    "price": "22.50",
+    "condition": "Good",
+    "image": "crewneck.png",
+    "sellerId": "user-2",
+    "repurposeIdeas": [
+      "Take in the waist for a tailored fit",
+      "Add contrast piping to the neckline",
+      "Frame as wall art for fan decor"
+    ],
+    "contactEmail": "person5@example.com"
+  },
+  {
+    "id": "item-6",
+    "title": "Flannel Overshirt",
+    "size": "L",
+    "price": "14.00",
+    "condition": "Fair",
+    "image": "crewneck.png",
+    "sellerId": "user-3",
+    "repurposeIdeas": [
+      "Sew into reusable gift wrap",
+      "Turn the back panel into a pillow",
+      "Add elbow patches for durability"
+    ],
+    "contactEmail": "person6@example.com"
+  },
+  {
+    "id": "item-7",
+    "title": "Corduroy Pants",
+    "size": "M",
+    "price": "18.00",
+    "condition": "Well Loved",
+    "image": "crewneck.png",
+    "sellerId": "user-1",
+    "repurposeIdeas": [
+      "Cut into shorts for summer",
+      "Use scraps for patch pockets",
+      "Create a mini crossbody bag"
+    ],
+    "contactEmail": "person7@example.com"
+  },
+  {
+    "id": "item-8",
+    "title": "Bomber Jacket",
+    "size": "L",
+    "price": "25.00",
+    "condition": "Fair",
+    "image": "crewneck.png",
+    "sellerId": "user-2",
+    "repurposeIdeas": [
+      "Replace the zipper with bold hardware",
+      "Add reflective tape for night walks",
+      "Turn sleeves into a laptop sleeve"
+    ],
+    "contactEmail": "person8@example.com"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "user-1",
+    "name": "Hannah Harper",
+    "email": "person1@example.com",
+    "password": "example-password",
+    "selling": [
+      "item-1",
+      "item-4",
+      "item-7"
+    ],
+    "favorites": [
+      "item-2",
+      "item-6"
+    ]
+  },
+  {
+    "id": "user-2",
+    "name": "Marcus Lee",
+    "email": "person3@example.com",
+    "password": "example-password",
+    "selling": [
+      "item-2",
+      "item-5",
+      "item-8"
+    ],
+    "favorites": [
+      "item-1",
+      "item-3"
+    ]
+  },
+  {
+    "id": "user-3",
+    "name": "Priya Shah",
+    "email": "person5@example.com",
+    "password": "example-password",
+    "selling": [
+      "item-3",
+      "item-6"
+    ],
+    "favorites": [
+      "item-4",
+      "item-5"
+    ]
+  }
+]

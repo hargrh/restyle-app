@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+:root{
+  --bg: #F6DCAC;
+  --card: #F7EBD5;       /* light aqua card */
+  --accent: #F85525;     /* orange accent/glow (darker) */
+  --cta: #028391;        /* teal CTA */
+  --heading: #0C2743;    /* navy heading */
+  --text: #143246;       /* body text */
+  --input-border: #F6A986;/* input border */
+}
+
+/* Page layout */
+:root, html, body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: var(--text);
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5px 16px 30px;
+  box-sizing: border-box;
+  font-family: 'Jersey 25', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Logo area above card */
+section > h1 {
+  font-size: 64px;
+  margin: 4px 0 2px;
+  color: var(--heading);
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+section > p {
+  margin: 0 0 18px;
+  color: var(--heading);
+  font-weight: 400;
+  text-align: center;
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+/* Card */
+form {
+  background: var(--card);
+  width: 420px;
+  max-width: calc(100% - 32px);
+  border-radius: 12px;
+  padding: 24px 24px 32px;
+  border: 2px solid rgb(0, 0, 0);
+  text-align: left;
+  position: relative;
+  z-index: 10;
+}
+
+form div {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-weight: 400;
+  margin: 0 0 6px 6px;
+  color: var(--heading);
+  text-align: left;
+  font-size: 22px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="file"],
+input:not([type]) {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 2px solid var(--input-border);
+  background: #fff;
+  box-sizing: border-box;
+  font-size: 18px;
+  color: #000; /*text in the form box color, change to whatever we decide on later */
+  font-family: inherit;
+}
+
+input::placeholder { color: #b6b6b6; font-size: 18px; }
+
+input:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(248,85,37,0.12);
+  border-color: #F85525;
+}
+
+/* Google button */
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 100%;
+  font-family: inherit;
+  font-size: 20px;
+}
+
+.google-btn img { width: 18px; height: 18px; }
+
+/* CTA */
+button[type="submit"] {
+  display: block;
+  margin: 12px auto 0;
+  background: var(--cta);
+  color: #fff;
+  border: 2px solid #000; /* black outline */
+  padding: 10px 30px; /* slightly reduce horizontal padding to account for border */
+  border-radius: 0; /* square corners */
+  font-weight: 800;
+  letter-spacing: 2px;
+  cursor: pointer;
+  font-size: 20px;
+  width: 55%;
+  font-family: inherit;
+}
+
+button[type="submit"]:hover { filter: brightness(0.95); }
+button[type="submit"]:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* Error list */
+#form-errors { margin-top: 12px; background: rgba(255,122,69,0.06); padding: 8px 12px; border-radius: 8px; }
+#form-errors ul { margin: 0; padding-left: 18px; }
+
+/* OR divider between password and social sign-in */
+.or-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0 12px;
+}
+.or-line {
+  flex: 1 1 auto;
+  height: 1px;
+  background: rgba(12,38,67,0.12);
+}
+.or-text {
+  font-weight: 700;
+  color: var(--heading);
+  padding: 0 6px;
+}
+
+/* Preview */
+img[alt="fabric preview"] { display: block; margin-top: 8px; border-radius: 8px; box-shadow: 0 6px 12px rgba(12,38,67,0.08); }
+
+/* Responsive */
+@media (max-width: 520px) {
+  form { width: 100%; padding: 20px; }
+  button[type="submit"] { width: 100%; }
+  section { padding: 24px 12px; }
+  /* reduce heading on small screens to keep layout usable */
+  section > h1 { font-size: 40px; }
+  /* slightly reduce the intro paragraph on small screens */
+  section > p { font-size: 16px; }
+}
+
+.jersey-25-regular {
+  font-family: "Jersey 25", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  /* font-size is intentionally omitted so page-level heading size controls actual size */
+}
+
+.restyle-logo {
+  width: 140px;
+  height: auto;
+  display: block;
+  margin: 30px auto 6px;
+}

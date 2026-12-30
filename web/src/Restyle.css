@@ -1,0 +1,235 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+.restyle-workspace {
+  background-color: #F6DCAC;
+  /* min-height: calc(100vh - 120px); */
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1.5rem 5rem;
+  box-sizing: border-box;
+  font-family: 'Jersey 25', sans-serif;
+  flex-direction: column;
+  align-items: center;
+}
+
+.restyle-auth-panel {
+  width: min(1200px, 100%);
+  background: rgba(255, 255, 255, 0.35);
+  border: 3px solid #e2ba77;
+  border-radius: 18px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.5rem;
+}
+
+.restyle-auth-panel .login-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.restyle-auth-panel .login-form input {
+  border: 2px solid #1d1c1a;
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.restyle-auth-panel .account-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.restyle-auth-panel .account-heading {
+  margin: 0;
+  font-size: 1rem;
+  color: #4b3c19;
+}
+
+.restyle-grid {
+  width: min(1200px, 100%);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.polaroid-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.polaroid-card {
+  width: min(360px, 80vw);
+  background-color: #FBFBFB;
+  border: 2px solid #1D1C1A;
+  border-radius: 20px;
+  padding: 1.5rem 1.5rem 2.25rem;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.polaroid-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.18);
+}
+
+.polaroid-card:focus-visible {
+  outline: 3px solid #028391;
+  outline-offset: 6px;
+}
+
+.photo-frame {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: 2px solid #C8C8C8;
+  background-color: #E6E6E6;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  overflow: hidden;
+}
+
+.uploaded-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.upload-placeholder svg {
+  display: block;
+}
+
+.polaroid-caption {
+  margin: 0;
+  font-size: 27px;
+  text-align: center;
+  color: #0E1A3F;
+  font-family: 'Jersey 25', sans-serif;
+}
+
+.file-input {
+  display: none;
+}
+
+.suggestions-panel {
+  flex: 1;
+  min-width: min(420px, 100%);
+  background-color: #F7EBD5;
+  border: 3px solid #211C1C;
+  border-radius: 24px;
+  padding: 2rem 2.5rem;
+  color: #1F1300;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.suggestions-panel h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  color: #1B1B1B;
+}
+
+.status-text {
+  font-size: 1.4rem;
+  color: #1F1300;
+}
+
+.error-text {
+  color: #B42318;
+}
+
+.success-text {
+  color: #1b8a2d;
+}
+
+.suggestions-list {
+  margin: 1.5rem 0;
+  padding-left: 1.75rem;
+  font-size: 1.5rem;
+  color: #0E1A3F;
+}
+
+.suggestions-list li + li {
+  margin-top: 0.35rem;
+}
+
+.cta-block {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 1.3rem;
+}
+
+.sell-form {
+  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.sell-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.1rem;
+  color: #0E1A3F;
+}
+
+.sell-form input {
+  border: 2px solid #1d1c1a;
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  font-size: 1rem;
+  font-family: inherit;
+  margin-top: 0.35rem;
+}
+
+.swap-btn {
+  align-self: flex-start;
+  background-color: #028391;
+  color: #fff;
+  border: 2px solid #0B2A34;
+  border-radius: 6px;
+  font-size: 1.35rem;
+  padding: 0.5rem 2.5rem;
+  font-family: 'Jersey 25', sans-serif;
+  letter-spacing: 1px;
+  transition: background-color 0.2s ease;
+}
+
+.swap-btn:hover {
+  background-color: #04A1B4;
+}
+
+.publish-btn {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .restyle-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .suggestions-panel {
+    width: 100%;
+  }
+}
+

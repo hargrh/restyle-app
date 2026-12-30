@@ -1,0 +1,259 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+.explore-page {
+  font-family: 'Jersey 25', sans-serif;
+  width: 100%;
+  min-height: calc(100vh - 160px);
+  background-color: #f6dcac;
+  padding: 2.5rem clamp(1rem, 5vw, 5rem) 4rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.section-header {
+  margin-bottom: 1rem;
+}
+
+.section-header h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #01204e;
+  margin: 0 0 0.25rem 0;
+}
+
+.section-header p {
+  margin: 0;
+  color: #1f1300;
+  font-size: 1.2rem;
+}
+
+.account-panel {
+  width: 100%;
+  max-width: 600px;
+}
+
+.liked-section,
+.selling-section,
+.market-section {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.liked-row {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.empty-text,
+.status {
+  font-size: 1.3rem;
+  color: #1f1300;
+  margin: 0.5rem 0 0;
+}
+
+.error-text {
+  color: #a0181a;
+}
+
+.card-grid {
+  display: grid;
+  gap: 1.75rem;
+  width: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+/* UPDATED: .explore-card now serves mainly as a structural container.
+   We removed the default border/bg/padding to get rid of the "outer" frame.
+*/
+.explore-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  isolation: isolate;
+  z-index: auto;
+  transition: transform 0.2s ease;
+  /* Removed padding, border, background, shadow from here */
+}
+
+/* Hover effect: We still lift the whole container */
+.explore-card:hover {
+  transform: translateY(-4px);
+}
+
+/* UPDATED: Only the mini (non-flipping) cards get the border/bg on the container itself 
+*/
+.explore-card--mini {
+  background: #fff;
+  border: 2px solid #1d1c1a;
+  border-radius: 16px;
+  /* box-shadow: 0 10px 18px rgba(0, 0, 0, 0.1); */
+  padding: 0.75rem 0.75rem 1.2rem;
+  height: auto; /* Let content dictate height */
+}
+/* .explore-card--mini:hover {
+  box-shadow: 0 16px 26px rgba(0, 0, 0, 0.15);
+} */
+
+.liked-row .explore-card {
+  flex: 0 0 240px;
+}
+
+.explore-card__image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border: 2px solid #1d1c1a;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.explore-card--mini .explore-card__image {
+  height: 160px;
+}
+
+.explore-card__body {
+  text-align: center;
+  width: 100%;
+}
+
+.explore-card__body h3 {
+  margin: 0 0 0.35rem 0;
+  font-size: 1.4rem;
+  color: #01204e;
+}
+
+.explore-card__body .meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  color: #1f1300;
+}
+
+.explore-card__body .condition {
+  margin: 0.35rem 0 0;
+  font-size: 1rem;
+  color: #4b3c19;
+}
+
+/* UPDATED: The visual card styles (border, bg, shadow) are now applied here 
+   so the flip card itself is the "card", not the container around it.
+*/
+.explore-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  
+  /* Card visual styles moved here */
+  border-radius: 16px; 
+  border: 2px solid #1d1c1a;
+  background: #fff;
+  /* box-shadow: 0 10px 18px rgba(0, 0, 0, 0.1); */
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0.75rem; /* Inner padding */
+  box-sizing: border-box;
+}
+
+/* Add hover shadow effect to the face when parent is hovered */
+/* .explore-card:hover .explore-face {
+  box-shadow: 0 16px 26px rgba(0, 0, 0, 0.15);
+} */
+
+.explore-face--back {
+  transform: rotateY(180deg);
+  justify-content: center;
+  text-align: left;
+  gap: 0.35rem;
+}
+
+.explore-flip-scene {
+  width: 100%;
+  height: 100%;
+  min-height: 320px; /* Ensure height for the 3D scene */
+  perspective: 1200px;
+  cursor: pointer;
+  position: relative;
+  pointer-events: auto;
+}
+
+.explore-flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s ease;
+  transform-style: preserve-3d;
+}
+
+.explore-flip-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.like-button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  border: none;
+  background: white;
+  border-radius: 999px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  cursor: pointer;
+  border: 2px solid #1d1c1a;
+  transition: transform 0.2s ease, background 0.2s ease;
+  z-index: 10;
+}
+
+.like-button:hover {
+  transform: scale(1.05);
+}
+
+.like-button.is-liked {
+  background: #ffe0e6;
+  border-color: #b30032;
+}
+
+.heart-icon {
+  width: 22px;
+  height: 22px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  .explore-page {
+    padding: 1.5rem;
+  }
+
+  .explore-card__image {
+    height: 180px;
+  }
+}
